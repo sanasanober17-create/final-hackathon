@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yandex Station - Professional Fixed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#1a1a1a] text-white min-h-screen flex flex-col overflow-x-hidden">
+
+    <nav class="w-full z-50">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-20 py-8 flex justify-between items-center">
+            <div class="flex items-center gap-2 shrink-0">
+                <div class="flex items-center gap-1">
+                    <div class="w-1.5 h-6 bg-white rounded-full"></div>
+                    <div class="w-1.5 h-4 bg-white rounded-full"></div>
+                    <div class="w-1.5 h-3 bg-white rounded-full"></div>
+                </div>
+                <span class="text-xl tracking-tight"><span class="font-extralight text-gray-400">Site</span><span class="font-bold">Logo</span></span>
+            </div>
+
+            <div class="flex items-center gap-10">
+                <div class="hidden lg:flex gap-10 text-sm font-medium text-gray-400">
+                    <a href="#" class="hover:text-white transition">About</a>
+                    <a href="#" class="hover:text-white transition">Features</a>
+                    <a href="#" class="hover:text-white transition">Pricing</a>
+                    <a href="#" class="hover:text-white transition">Gallery</a>
+                    <a href="#" class="hover:text-white transition">Team</a>
+                </div>
+
+                <button class="hidden lg:block px-6 py-2 border border-gray-500 rounded-md text-xs uppercase tracking-widest hover:bg-white/10 transition">
+                    Add to cart
+                </button>
+
+                <div class="lg:hidden flex flex-col items-center gap-2">
+                    <div class="cursor-pointer flex flex-col gap-1 px-2 py-2 bg-white/5 rounded-lg">
+                        <span class="block w-6 h-0.5 bg-white"></span>
+                        <span class="block w-6 h-0.5 bg-white"></span>
+                        <span class="block w-6 h-0.5 bg-white"></span>
+                    </div>
+                    <button class="px-3 py-1 border border-white/50 rounded-md text-[8px] uppercase tracking-tighter">
+                        Add to cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-1 flex flex-col lg:flex-row items-center max-w-[1440px] mx-auto px-6 md:px-20 w-full relative">
+    
+    <div class="w-full lg:w-1/2 z-30 text-center lg:text-left mb-10 lg:mb-0 lg:pb-20">
+        <h1 class="text-3xl md:text-5xl lg:text-5xl font-bold leading-tight">
+            <span class="text-[#BC39FF]">Yandex.Station</span> — <br>
+            smart speaker with <br class="hidden lg:block"> voice assistant Alice
+        </h1>
+        <p class="mt-6 text-gray-400 text-lg md:text-xl leading-relaxed max-w-md mx-auto lg:mx-0">
+            Control your voice: at your request, she will fill the house 
+            with music, show a movie with good sound or just chat with you.
+        </p>
+        <button class="mt-8 px-8 py-4 bg-gradient-to-r from-[#FFE259] to-[#FFA751] text-black border border-white/80 font-bold rounded-lg hover:scale-105 hover:brightness-110 transition">
+            Buy on Yandex Market
+        </button>
+    </div>
+
+   <div class="  w-full lg:w-1/2 flex items-end justify-center lg:justify-end relative lg:absolute lg:right-0 lg:bottom-0 pointer-events-none">
+    
+    <div class="z-20 -mr-20 md:-mr-32 lg:-mr-40 pb-0">
+        <img src="./images/speaker 1.png" alt="Small Speaker" 
+             class=" h-[180px] md:h-[280px] lg:h-[350px] w-auto object-contain block ">
+    </div>
+
+    <div class="z-10 pb-0">
+        <img src="./images/speaker 2.png" alt="Large Speaker" 
+             class="h-[280px] md:h-[450px] lg:h-[450px] w-auto object-contain block drop-shadow-[-30px_10px_50px_rgba(0,0,0,0.5)]">
+    </div>
+    
+</div>
+</main>
+</body>
+</html>
